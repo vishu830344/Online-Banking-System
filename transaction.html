@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueBank - Transactions</title>
+    <link rel="stylesheet" href="transaction.css">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h2 class="logo">Blue<span>Bank</span></h2>
+
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="transactions.html" class="active">📄 Transactions</a>
+    <a href="transfer.html">💸 Transfer Money</a>
+    <a href="profile.html">👤 Profile</a>
+    <a href="login.html" class="logout">🚪 Logout</a>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <h1>Your Transactions</h1>
+
+    <!-- FILTER BAR -->
+    <div class="filter-bar">
+        <select>
+            <option>All</option>
+            <option>Credit</option>
+            <option>Debit</option>
+        </select>
+
+        <input type="date">
+
+        <button class="btn">Filter</button>
+    </div>
+
+    <!-- TRANSACTION TABLE -->
+    <table>
+
+        <tr>
+            <th>Date</th>
+            <th>Description</th>
+            <th>Type</th>
+            <th>Amount</th>
+        </tr>
+
+        <tr>
+            <td>04-Nov-2025</td>
+            <td>Received from Aman</td>
+            <td class="credit">Credit</td>
+            <td class="credit">+ ₹1200</td>
+        </tr>
+
+        <tr>
+            <td>03-Nov-2025</td>
+            <td>Food Order</td>
+            <td class="debit">Debit</td>
+            <td class="debit">- ₹540</td>
+        </tr>
+
+        <tr>
+            <td>02-Nov-2025</td>
+            <td>Electricity Bill</td>
+            <td class="debit">Debit</td>
+            <td class="debit">- ₹900</td>
+        </tr>
+
+        <tr>
+            <td>01-Nov-2025</td>
+            <td>Salary</td>
+            <td class="credit">Credit</td>
+            <td class="credit">+ ₹25,000</td>
+        </tr>
+
+    </table>
+
+</div>
+
+</body>
+</html>

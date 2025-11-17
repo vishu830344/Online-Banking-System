@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #f4f7ff;
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width: 230px;
+    background: #003399;
+    color: white;
+    height: 100vh;
+    padding: 30px 20px;
+    position: fixed;
+}
+
+.logo{
+    font-size: 26px;
+    margin-bottom: 40px;
+}
+
+.logo span{
+    color: #80aaff;
+}
+
+.sidebar a{
+    display: block;
+    text-decoration: none;
+    padding: 12px;
+    margin: 5px 0;
+    font-size: 16px;
+    border-radius: 8px;
+    color: white;
+    transition: 0.3s;
+}
+
+.sidebar a:hover{
+    background: #1a4fd3;
+}
+
+.sidebar .active{
+    background: #1a4fd3;
+}
+
+.logout{
+    margin-top: 40px;
+    background: #ff3d3d;
+}
+
+/* MAIN CONTENT */
+.main{
+    margin-left: 250px;
+    padding: 40px;
+    width: 100%;
+}
+
+h1{
+    font-size: 32px;
+    color: #003399;
+}
+
+/* TRANSFER BOX */
+.transfer-box{
+    margin-top: 30px;
+    background: rgba(255,255,255,0.7);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+    width: 450px;
+}
+
+.input-group{
+    margin-bottom: 20px;
+}
+
+label{
+    font-size: 14px;
+    font-weight: 500;
+    color: #003399;
+}
+
+input{
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 10px;
+    border: 2px solid #cdd7ff;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+input:focus{
+    border-color: #0055ff;
+}
+
+.btn{
+    width: 100%;
+    padding: 12px;
+    background: #0055ff;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #003399;
+}

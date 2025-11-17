@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueBank - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+<div class="sidebar">
+    <h2 class="logo">Blue<span>Bank</span></h2>
+
+    <a href="dashboard.html" class="active">🏠 Dashboard</a>
+    <a href="transaction.html">📄 Transactions</a>
+    <a href="transfer.html">💸 Transfer Money</a>
+    <a href="profile.html">👤 Profile</a>
+    <a href="login.html" class="logout">🚪 Logout</a>
+    <a href="main.html" >🏡 Home</a>
+</div>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="main">
+
+    <h1>Welcome Back, User</h1>
+
+    <!-- BALANCE CARD -->
+    <div class="balance-card">
+        <div>
+            <h2>Available Balance</h2>
+            <h1>₹ 82,450.00</h1>
+        </div>
+        <img src="https://cdn-icons-png.flaticon.com/512/891/891462.png">
+    </div>
+
+    <!-- QUICK ACTIONS -->
+    <h2 class="section-title">Quick Actions</h2>
+    <div class="actions">
+
+        <div class="action-box">
+            <img src="https://cdn-icons-png.flaticon.com/512/2989/2989993.png">
+            <p><a href="transfer.html">Send Money</a></p>
+        </div>
+
+        <div class="action-box">
+            <img src="https://cdn-icons-png.flaticon.com/512/992/992651.png">
+            <p><a href="transactions.html">View Transactions</a></p>
+        </div>
+
+        <div class="action-box">
+            <img src="https://cdn-icons-png.flaticon.com/512/1250/1250615.png">
+            <p><a href="profile.html">Edit Profile</a></p>
+        </div>
+
+       
+    </div>
+
+    <!-- RECENT TRANSACTIONS -->
+    <h2 class="section-title">Recent Transactions</h2>
+    <div class="transaction-list">
+
+        <div class="transaction">
+            <span>+ ₹1200</span>
+            <p>Received from Aman</p>
+        </div>
+
+        <div class="transaction">
+            <span class="spent">- ₹540</span>
+            <p>Paid for Food</p>
+        </div>
+
+        <div class="transaction">
+            <span class="spent">- ₹900</span>
+            <p>Electricity Bill</p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueBank - Transfer Money</title>
+    <link rel="stylesheet" href="transfer.css">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h2 class="logo">Blue<span>Bank</span></h2>
+
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="transactions.html">📄 Transactions</a>
+    <a href="transfer.html" class="active">💸 Transfer Money</a>
+    <a href="profile.html">👤 Profile</a>
+    <a href="login.html" class="logout">🚪 Logout</a>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <h1>Transfer Money</h1>
+
+    <div class="transfer-box">
+
+        <form>
+
+            <div class="input-group">
+                <label>Recipient Name</label>
+                <input type="text" placeholder="Enter recipient name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Account Number</label>
+                <input type="text" placeholder="Enter account number" required>
+            </div>
+
+            <div class="input-group">
+                <label>IFSC Code</label>
+                <input type="text" placeholder="Enter IFSC code" required>
+            </div>
+
+            <div class="input-group">
+                <label>Amount (₹)</label>
+                <input type="number" placeholder="Enter amount" required>
+            </div>
+
+            <div class="input-group">
+                <label>Message (optional)</label>
+                <input type="text" placeholder="Write a note">
+            </div>
+
+            <button class="btn">Send Money</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

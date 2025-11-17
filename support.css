@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #f4f7ff;
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width: 230px;
+    background: #003399;
+    color: white;
+    height: 100vh;
+    padding: 30px 20px;
+    position: fixed;
+}
+
+.logo{
+    font-size: 26px;
+    margin-bottom: 40px;
+}
+
+.logo span{
+    color: #80aaff;
+}
+
+.sidebar a{
+    display: block;
+    text-decoration: none;
+    padding: 12px;
+    margin: 5px 0;
+    font-size: 16px;
+    border-radius: 8px;
+    color: white;
+    transition: 0.3s;
+}
+
+.sidebar a:hover{
+    background: #1a4fd3;
+}
+
+.sidebar .active{
+    background: #1a4fd3;
+}
+
+.logout{
+    margin-top: 40px;
+    background: #ff3d3d;
+}
+
+/* MAIN */
+.main{
+    margin-left: 250px;
+    padding: 40px;
+    width: 100%;
+}
+
+h1{
+    font-size: 32px;
+    color: #003399;
+}
+
+/* CONTACT FORM */
+.contact-form{
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+.contact-form h2{
+    color: #003399;
+    margin-bottom: 20px;
+}
+
+.contact-form label{
+    display: block;
+    margin: 12px 0 6px;
+    color: #003399;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #cdd7ff;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color: #0055ff;
+}
+
+.btn{
+    margin-top: 20px;
+    padding: 12px;
+    background: #0055ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #003399;
+}
+
+/* FAQ */
+.faq-section{
+    margin-top: 30px;
+}
+
+.faq-section h2{
+    color: #003399;
+    margin-bottom: 20px;
+}
+
+.faq{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0px 5px 18px rgba(0,0,0,0.08);
+}
+
+.faq h3{
+    color: #0055ff;
+    margin-bottom: 10px;
+}
+
+.faq p{
+    color: #333;
+    font-size: 14px;
+}
